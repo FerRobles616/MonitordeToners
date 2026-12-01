@@ -1,0 +1,16 @@
+# Datos reales de la empresa: nunca subir
+__pycache__/
+*.pyc
+impresoras.json
+impresoras_guardadas.json
+impresoras_sin_acceso.json
+impresoras_respaldo_*.json
+config_pedido.json
+sucursales.json
+pedidos_toner.json
+pedidos_respaldo_*.json
+estado_toner.json
+historial_toner.csv
+reporte_toner.html
+registro_servidor.log
+python_ruta.txt

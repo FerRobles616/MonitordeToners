@@ -1,0 +1,16 @@
+{
+  "sucursales": [
+    {
+      "sucursal": "SUCURSAL CENTRO",
+      "grupo": "EMPRESA DEMO",
+      "direccion": "Av. Ejemplo 123",
+      "ciudad": "Asunción"
+    },
+    {
+      "sucursal": "SUCURSAL NORTE",
+      "grupo": "EMPRESA DEMO",
+      "direccion": "Calle Demo 456",
+      "ciudad": "Luque"
+    }
+  ]
+}

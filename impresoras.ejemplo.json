@@ -1,0 +1,64 @@
+{
+  "servidor": {
+    "puerto": 8080,
+    "intervalo_minutos": 10,
+    "solo_local": false
+  },
+  "snmp": {
+    "comunidad": "public",
+    "puerto": 161,
+    "timeout": 3,
+    "reintentos": 2,
+    "version": 2
+  },
+  "umbrales": {
+    "aviso": 20,
+    "critico": 10
+  },
+  "solo_toner": true,
+  "solo_negro": true,
+  "incluir_residual": false,
+  "respaldo_web": false,
+  "horas_entre_avisos": 24,
+  "hilos": 12,
+  "salida": {
+    "csv": "historial_toner.csv",
+    "html": "reporte_toner.html",
+    "estado": "estado_toner.json"
+  },
+  "correo": {
+    "activo": false,
+    "servidor": "smtp.office365.com",
+    "puerto": 587,
+    "tls": true,
+    "ssl": false,
+    "usuario": "alertas@ejemplo.com",
+    "clave_env": "TONER_SMTP_CLAVE",
+    "de": "alertas@ejemplo.com",
+    "para": [
+      "soporte@ejemplo.com"
+    ]
+  },
+  "pedidos_automaticos": {
+    "activo": true,
+    "disparar_en": "AVISO",
+    "dias_entre_pedidos": 15
+  },
+  "impresoras": [
+    {
+      "nombre": "Kyocera Recepcion",
+      "grupo": "EMPRESA DEMO",
+      "sucursal": "SUCURSAL CENTRO",
+      "ubicacion": "Recepcion",
+      "ip": "192.168.1.50"
+    },
+    {
+      "nombre": "Ricoh Administracion",
+      "grupo": "EMPRESA DEMO",
+      "sucursal": "SUCURSAL NORTE",
+      "ubicacion": "Administracion",
+      "ip": "192.168.1.51",
+      "umbral_aviso": 30
+    }
+  ]
+}

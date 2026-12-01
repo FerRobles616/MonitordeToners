@@ -1,0 +1,30 @@
+{
+  "proveedores": [
+    {
+      "id": "proveedor_a",
+      "nombre": "Proveedor A",
+      "numero": "595210000000",
+      "marcas": []
+    },
+    {
+      "id": "proveedor_b",
+      "nombre": "Proveedor B",
+      "numero": "595210000001",
+      "marcas": [
+        "kyocera",
+        "samsung",
+        "taskalfa",
+        "ecosys"
+      ]
+    }
+  ],
+  "tecnicos": [
+    {
+      "id": "tecnico-demo",
+      "nombre": "Nombre Apellido",
+      "correo": "tecnico@empresa-demo.com",
+      "telefono": "0981000000",
+      "entidad": "Empresa Demo S.A."
+    }
+  ]
+}
